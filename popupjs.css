@@ -1,0 +1,125 @@
+.popup-div{
+    height: 300px;
+    width: 400px;
+    /* border: 1px solid black; */
+    top: 20px;
+    left: 400px;
+    position: fixed;
+    background-color: white;
+    box-shadow: 1px 1px 10px rgb(184, 215, 26);
+    /* border: none; */
+    border-radius: 10px;
+}
+.pop-div{
+    height: 300px;
+    width: 400px;
+    /* border: 1px solid black; */
+    border-radius: 10px;
+}
+.close{
+    height: 90px;
+    width: 90px;
+    /* border: 1px solid black; */
+    color: black;
+    font-weight: bolder;
+    margin-left: 375px;
+}
+.can{
+    margin-top: 5px;
+}
+.perant-div{
+    height: 280px;
+    width: 390px;
+    /* border: 1px solid black; */
+    margin: auto;
+    display: flex;
+}
+.one-div{
+    height: 280px;
+    width: 170px;
+    /* border: 1px solid black; */
+}
+.image-div{
+    height: 120px;
+    width: 120px;
+    margin-left: 25px;
+}
+.p-tag{
+
+    margin-left: 25px;
+}
+.price{
+    height: 40px;
+    width: 30px;
+    /* border: 1px solid black; */
+    margin: auto;
+}
+.amound-div{
+    height: 40px;
+    width: 130px;
+    border: 1px solid black;
+    margin: auto;
+    display: flex;
+}
+.digriment{
+    height: 40px;
+    width: 40px;
+    border: 1px solid black;
+}
+
+.numbers{
+    height: 40px;
+    width: 50px;
+    border: 1px solid black;
+}
+
+.indriment{
+    height: 40px;
+    width: 40px;
+    border: 1px solid black;
+}
+
+
+
+
+
+.two-div{
+    height: 280px;
+    width: 220px;
+    /* border: 1px solid black; */
+}
+.details{
+    height: 25px;
+    width: 165px;
+    margin-top: 20px;
+    margin-left: 25px;
+    border: 1px solid black;
+    /* margin: auto; */
+}
+.yourname{
+    height: 35px;
+    width: 170px;
+    margin-left: 20px;
+    outline: none;
+    
+}
+.youraddress{
+    height: 90px;
+    width: 170px;
+    margin-left: 20px;
+    margin-top: 10px;
+    outline: none;
+}
+.buy{
+    height: 40px;
+    width: 180px;
+    margin-left: 20px;
+    margin-top: 10px;
+    background-color: rgb(71, 176, 42);
+    color: white;
+    border: none;
+    outline: none;
+}
+.buy:hover{
+    background-color: rgb(41, 133, 15);
+}

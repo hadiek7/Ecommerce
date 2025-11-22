@@ -1,0 +1,141 @@
+.subparent{
+    height: 630px;
+    max-width: 1264px;
+    border: 1px solid black;
+    /* display: none; */
+}
+.subnavbar{
+    height: 63px;
+    max-width: 1264px;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-between;
+}
+.subname{
+    height: 60px;
+    width: 179px;
+    /* border: 1px solid black; */
+    display: flex;
+    margin-left: 20px;
+    
+}
+.subnam{
+    height: 40px;
+    width: 75px;
+    /* border: 1px solid black; */
+    margin-left:0px;
+    margin-top: 0px;
+    
+}
+.subhyper{
+    height: 20px;
+    width: 100px;
+    /* border: 1px solid black; */
+    margin-top: 19px;
+    font-size: 18px;
+    color: rgb(10, 192, 10);
+}
+.kidakatte{
+    height: 20px;
+    width: 179px;
+    /* border: 1px solid black; */
+    margin-top: 41px;
+    margin-left: -170px;
+}
+.subprofeile{
+    height: 63px;
+    width: 70px;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.subprofile-icon{
+    height: 30px;
+    width: 30px;
+    /* border: 1px solid black; */
+    color: black;
+
+}
+.sub-serch{
+    height: 40px;
+    max-width: 1250px;
+    border: 1px solid black;
+    display: flex;
+    margin: auto;
+    border-radius: 3px;
+}
+.sub-serch-icon{
+    height: 40px;
+    width: 30px;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    font-size: 18px;
+}
+.sub-search-button-1{
+    height: 40px;
+    max-width :1020px;
+    border: 1px solid black;
+    font-size: 17px;
+    /* border: none;
+    outline: none; */
+    margin-left: 5px;
+}
+.shop-by{
+    height: 40px;
+    max-width: 1279px;
+    border: 1px solid black;
+}
+.shop-by-name{
+    height: 20px;
+    width: 150px;
+    border: 1px solid black;
+    margin-top: 10px;
+    font-weight: bolder;
+}
+.shop-by-prodecte{
+    height: 123px;
+    max-width: 1279px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.shop-by-prodecte-1{
+    height: 120px;
+    width: 500px;
+    /* border: 1px solid black; */
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.full{
+    height: 100px;
+    width: 500px;
+    /* border: 1px solid black; */
+    border-radius: 10px;
+    background-color: rgb(220, 240, 235);
+    display: flex;
+    justify-content: center;
+}
+.fun{
+    height: 100px;
+    width: 130px;
+
+}
+.nikname{
+    height: 20px;
+    width: 500px;
+    /* border: 1px solid black; */
+    margin-top: 0;
+    display: flex;
+    /* margin: auto; */
+    justify-content: center;
+}
+/* @media screen and (max-width:1020px) {
+    .subparent{
+        display: block;
+    }
+    
+} */

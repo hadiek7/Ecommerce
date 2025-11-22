@@ -1,0 +1,99 @@
+body{
+    margin: 0px;
+    font-family: sans-serif;
+    background-color: rgb(171, 241, 108);
+}
+
+.contact{
+    height: 630px;
+    max-width: 1278px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* flex-wrap: wrap;
+    flex-direction: column; */
+}
+.mein{
+    height: 450px;
+    width: 1200px;
+    /* border: 1px solid black; */
+    display: flex;
+}
+.one{
+    height: 450px;
+    width: 700px;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.onesub{
+    height: 450px;
+    width: 600px;
+    /* border: 1px solid black; */
+}
+.ne{
+    height: 50px;
+    width: 600px;
+    border: 1px solid black;
+    /* margin-left: 50px; */
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.you{
+    height: 150px;
+    width: 600px;
+    /* border: 1px solid black; */
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.come{
+    height: 50px;
+    width: 600px;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin-top: 20px;
+    color: white;
+    background-color: rgb(63, 244, 39);
+}
+.come:hover{
+    background-color: rgb(96, 197, 20);
+    color: azure;
+}
+h2{
+    margin-left: 230px;
+    color: rgb(103, 222, 43);
+}
+.two{
+    height: 450px;
+    width: 500px;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mein2{
+    height: 350px;
+    width: 400px;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.twosub{
+    height: 300px;
+    width: 350px;
+    /* border: 1px solid black; */
+}
+.colam{
+    height: 100px;
+    width: 350px;
+    /* border: 1px solid black; */
+    display: flex;
+}
+.num{
+    margin-left: 15px;
+    margin-top: 20px;
+}
